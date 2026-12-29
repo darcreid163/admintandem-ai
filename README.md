@@ -1,6 +1,6 @@
 # AdminTandem AI — Native
 
-**TEST ONLY — not approved for production or WordPress.org.** This clean-history repository is the Native source lane. On the audit metadata candidate branch, the source differs from the original distributed 2.1.30 test ZIP in documentation and plugin headers only. It is the public Native source lane. Use only a separate test site with a backup.
+**TEST ONLY — not approved for production or WordPress.org.** This clean-history repository is the Native source lane. On the audit metadata candidate branch, the source differs from the original distributed 2.1.30 test ZIP in documentation, plugin headers and the localization domain for two existing messages only. It is the public Native source lane. Use only a separate test site with a backup.
 
 - Canonical service: https://admintandemai.ru/mcp
 - Author: Andriyanov N.G. · GPL-2.0-or-later (see [license](okean-ai-admin/LICENSE)).
