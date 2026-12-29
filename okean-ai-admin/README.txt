@@ -1,20 +1,20 @@
 === AdminTandem AI Commercial ===
 Contributors: darcreid
 Tags: ai, mcp, woocommerce, elementor, gutenberg
-Requires at least: 6.4
+Requires at least: 7.0.6
 Tested up to: 7.2
 Requires PHP: 8.2
 Stable tag: 2.1.30
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Connect AI assistants to WordPress with a controlled workflow for planning, reviewing, applying and verifying site changes.
+Connect MCP-compatible AI assistants to WordPress with planning, review, approval and verification.
 
 == Description ==
 
-**TEST ONLY:** AdminTandem AI Commercial 2.1.30 is an isolated WoodMart/MySQL qualification build. Not approved for production, public downloads or WordPress.org submission. Audit #299 remains open.
+**TEST ONLY:** AdminTandem AI Commercial 2.1.30 is an isolated WoodMart/MySQL qualification build. Available for separate-site testing only; not approved for production or WordPress.org submission. Independent release review remains open.
 
-WP AI Admin connects WordPress to compatible AI assistants and Model Context Protocol (MCP) clients. It helps administrators inspect a site, prepare proposed changes, review a before-and-after diff, authorize an operation, apply it and verify the result.
+AdminTandem AI connects WordPress to compatible AI assistants and Model Context Protocol (MCP) clients. It helps administrators inspect a site, prepare proposed changes, review a before-and-after diff, authorize an operation, apply it and verify the result.
 
 The normal operation lifecycle is:
 
@@ -35,7 +35,7 @@ Rollback is available for supported operations when the recorded before-state ca
 * **Media and menus:** upload supported media, update selected attachment metadata, and manage supported navigation menus and items.
 * **WordPress content:** work with supported posts, pages, excerpts and content.
 * **Guarded settings and files:** allowlisted option and file operations use security checks; executable files and sensitive paths are restricted.
-* **Required Cloud service:** connect to WP AI Admin Cloud for centralized account/site management, server-authoritative usage information and licensing features. Cloud features require a separate service connection and are governed by the service's terms.
+* **Required Cloud service:** connect to AdminTandem AI Cloud for centralized account/site management, server-authoritative usage information and licensing features. Cloud features require a separate service connection and are governed by the service's terms.
 
 Available tools depend on the connected client, site permissions, installed plugins and server policy. Not every third-party plugin or custom field is automatically supported.
 
@@ -51,16 +51,16 @@ Review proposed changes and keep current backups before enabling write capabilit
 
 == Installation ==
 
-1. Download the official WP AI Admin plugin ZIP.
+1. Download the official AdminTandem AI plugin ZIP.
 2. In WordPress, open **Plugins > Add New Plugin > Upload Plugin**.
 3. Select the ZIP, choose **Install Now**, then **Activate Plugin**.
-4. Open **WP AI Admin** in the administration menu.
-5. Follow the connection instructions to pair with WP AI Admin Cloud. This edition does not expose a standalone local OAuth or MCP endpoint to AI clients.
+4. Open **AdminTandem AI** in the administration menu.
+5. Follow the connection instructions to pair with AdminTandem AI Cloud. This edition does not expose a standalone local OAuth or MCP endpoint to AI clients.
 6. Review available tools, permissions and approval settings before enabling write operations.
 
 **Requirements**
 
-* WordPress 6.4 or later.
+* WordPress 7.0.6 or later. Exact candidate minimum-version qualification is pending.
 * PHP 8.2 or later; PHP 8.3 is recommended.
 * PHP Sodium extension.
 * HTTPS is strongly recommended for authenticated remote connections.
@@ -73,7 +73,7 @@ Install newer official Commercial ZIPs under the existing okean-ai-admin folder.
 
 = Does Native assign a local tariff before Cloud pairing? =
 
-No. Native has no standalone tariff catalogue, Local Owner licence or local quota fallback. Until a fresh signed entitlement is received from WP AI Admin Cloud, the plan and quota are shown as unknown and billable MCP/Agent actions are blocked. The Cloud Gateway is the sole authority for plan, quota and usage.
+No. Native has no standalone tariff catalogue, Local Owner licence or local quota fallback. Until a fresh signed entitlement is received from AdminTandem AI Cloud, the plan and quota are shown as unknown and billable MCP/Agent actions are blocked. The Cloud Gateway is the sole authority for plan, quota and usage.
 
 
 = Can an AI assistant change my live site without review? =
@@ -86,17 +86,17 @@ Supported operations retain a before-state for conflict-checked rollback. Rollba
 
 = Which AI assistants can connect? =
 
-Native does not provide a standalone local MCP/OAuth connection screen. Pairing is initiated and managed in the WP AI Admin Cloud cabinet. The Native MCP REST endpoint remains an internal transport for Cloud Core and accepts only short-lived, signed Cloud Core site assertions. Compatible AI clients connect through the Cloud cabinet; availability may also depend on the client's product, plan and settings.
+Native does not provide a standalone local MCP/OAuth connection screen. Pairing is initiated and managed in the AdminTandem AI Cloud cabinet. The Native MCP REST endpoint remains an internal transport for Cloud Core and accepts only short-lived, signed Cloud Core site assertions. Compatible AI clients connect through the Cloud cabinet; availability may also depend on the client's product, plan and settings.
 
-= Do I need WP AI Admin Cloud? =
+= Do I need AdminTandem AI Cloud? =
 
-Native-local MCP/OAuth authorization and token issuance are retired. All AI requests, including reads and writes, are brokered by WP AI Admin Cloud, which authenticates the account and site, applies permissions, and accounts for usage. The Cloud service is the sole source of truth for licences, plans and quotas; an unpaired, disconnected or unverified Native site has no local tariff or authorization fallback.
+Native-local MCP/OAuth authorization and token issuance are retired. All AI requests, including reads and writes, are brokered by AdminTandem AI Cloud, which authenticates the account and site, applies permissions, and accounts for usage. The Cloud service is the sole source of truth for licences, plans and quotas; an unpaired, disconnected or unverified Native site has no local tariff or authorization fallback.
 
 = Are WooCommerce and Elementor required? =
 
 No. Each is required only for its own integration features. Core WordPress tools can be used without either plugin.
 
-= Does WP AI Admin store AI conversations? =
+= Does AdminTandem AI store AI conversations? =
 
 The plugin stores operation and audit information needed for lifecycle, verification and rollback features. It is not designed to store full AI conversations or arbitrary tool-response transcripts.
 
@@ -110,7 +110,7 @@ Yes. Keep regular database and file backups, test important changes on staging, 
 
 == Privacy ==
 
-WP AI Admin processes site information needed for tools and operations requested by an administrator. Depending on the tools used, this can include site content, product, order or customer data, and site metadata. When connected to WP AI Admin Cloud or another MCP client, relevant information is transmitted to that service/client to perform the requested operation.
+AdminTandem AI processes site information needed for tools and operations requested by an administrator. Depending on the tools used, this can include site content, product, order or customer data, and site metadata. When connected to AdminTandem AI Cloud or another MCP client, relevant information is transmitted to that service/client to perform the requested operation.
 
 The plugin stores operation records and audit data required for verification and rollback. Optional Cloud account, licensing and usage information is processed by the Cloud service under its separate policies. Do not include passwords, API keys, access tokens or private keys in prompts or support messages. Review the connected service's terms and privacy information before pairing.
 
@@ -122,12 +122,12 @@ By default, uninstall preserves local operation history, audit records, Cloud pa
 
 For Commercial usage questions, use the support contact at https://admintandemai.ru/kontakty/. Include the plugin version and sanitized error details. Never post passwords, tokens, private keys, customer records or unredacted callback URLs.
 
-For security issues, follow the private reporting instructions in the project's SECURITY.md file: https://github.com/darcreid163/okean-ai-admin/blob/main/SECURITY.md
+To report a security concern, use the private support route at https://admintandemai.ru/kontakty/. Do not include customer data or credentials in a public issue.
 
 == Changelog ==
 
 = 2.1.30 =
-* Isolated QA build derived from the exact previously tested private tree 07f4def2628fe1fbe12a48c69c72bb8179ff5e17. No new runtime behaviour beyond version metadata. WoodMart MCP 1.0.1 adapter remains available with a compatible theme. Cloud Core 0.3.14-dev. Qualification pending.
+* WoodMart compatibility test build; the documented paired Cloud test version is 0.3.17-dev. Final qualification is pending.
 
 = 2.1.29 =
 * Commercial release reconciliation candidate; preserves 128 Native definitions and the legacy plugin identity. The public Cloud catalog exposes 118 callable site tool definitions; ten legacy batch scheduler/local QA/cleanup actions are marked unavailable. Use cloud_site_batch_call (up to 20 items, exact per-item receipts and idempotency) and cloud_site_batch_receipt for supported bulk operations.
@@ -145,7 +145,7 @@ For security issues, follow the private reporting instructions in the project's 
 * Native operation, licence, pairing and diagnostics timestamps display in Moscow time.
 
 = 2.1.19 =
-* Security: make WP AI Admin Cloud the sole source of licence, tariff and quota authority; remove standalone Native Local Owner and local quota fallback.
+* Security: make AdminTandem AI Cloud the sole source of licence, tariff and quota authority; remove standalone Native Local Owner and local quota fallback.
 * Security: block direct Native MCP/Agent billable writes and restrict external REST bearer/Application Password credentials to read-only requests; preserve the wp-admin human approval flow.
 * Fix: distinguish signed Cloud projection expiry from the actual licence expiry so perpetual Free entitlements remain valid.
 * Compatibility: preserve legacy local licence records as inert history and show unknown quota until a fresh signed Cloud projection is verified.
@@ -172,10 +172,10 @@ Test environment only. Do not install on live websites.
 Do not activate two Native editions on the same site. Back up before switching and never uninstall the edition being replaced.
 
 = 2.1.21 =
-Cloud Core now owns all account, licence, tariff, quota and AI authorization decisions. Update Native and Cloud Core as a matched pair; do not uninstall the Native plugin during upgrade, so existing site pairing credentials and WordPress sandbox records remain intact. Manual wp-admin sandbox approvals remain available.
+Cloud Core owns account, licence, tariff, quota and remote authorization. Upgrade Native and Core as a matched pair. Do not uninstall Native during an upgrade; preserve site pairing and operation records.
 
 = 2.1.19 =
-Cloud now owns all plan and quota decisions. Paired sites display the signed server entitlement; unpaired or unverified sites no longer receive a local Free fallback. Reconnect a site if its existing pairing does not provide a current signed usage projection. As a safety measure, the build update disables AI Lifecycle Control and Test Automation sessions; an administrator must review and re-enable them if still required.
+Plan and quota are server-managed. Reconnect if the current signed entitlement is unavailable. Upgrade disables AI Lifecycle Control and Test Automation sessions; review both before re-enabling.
 
 = 2.1.18 =
 Security and compatibility update. Rate-limit admission is now atomic across concurrent requests. The database upgrade adds a dedicated counter table and preserves existing operation, connection and quota records.
