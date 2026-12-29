@@ -1,0 +1,8 @@
+.env
+.env.*
+*.sql
+*.sql.gz
+*.log
+wp-config.php
+node_modules/
+vendor/

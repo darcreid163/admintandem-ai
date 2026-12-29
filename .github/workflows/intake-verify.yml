@@ -1,0 +1,25 @@
+name: Intake verification (not release approval)
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        php: ['8.2', '8.5']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - name: Verify exact test input and PHP syntax
+        working-directory: okean-ai-admin
+        run: |
+          set -euo pipefail
+          sha256sum -c ../SHA256SUMS
+          find . -type f -name '*.php' -print0 | xargs -0 -n1 php -l

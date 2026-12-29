@@ -1,0 +1,11 @@
+WP AI Admin Build Metadata (not a cryptographic signature)
+Version: 2.1.30
+Build ID: 2.1.30-woodmart-test-only-20261229
+Release channel: commercial_beta
+Release profile: commercial_beta_candidate
+Status: TEST ONLY - NOT FOR PRODUCTION OR WORDPRESS.ORG
+Exact input tree: 07f4def2628fe1fbe12a48c69c72bb8179ff5e17; only version/build metadata and readme changed for this package.
+Cloud Core: 0.3.14-dev (paired QA candidate)
+Author: Andriyanov N.G.
+Prior private tree ordinary results: 27/27 lifecycle operations plus media, 115/118 Core tools; not a new verification of these archives. Older 887 baseline with real WoodMart passed 2/3 ordinary tools on SQLite. Full WoodMart MySQL trial and independent security audit #299 remain open. No production installation or publication permitted.
+Commercial plugin basename: okean-ai-admin/okean-ai-admin.php
