@@ -4,9 +4,8 @@
  * Update URI: https://admintandemai.ru/
  * Description: TEST ONLY - Not approved for production. Universal AI Admin for WordPress with sandbox, diff, preview, approval, verification, rollback, Elementor, WooCommerce, Gutenberg, files and MCP.
  * Version: 2.1.30
- * Requires at least: 6.4
+ * Requires at least: 7.0.6
  * Requires PHP: 8.2
- * Tested up to: 7.2
  * WC requires at least: 8.0
  * WC tested up to: 11.4.1
  * License: GPL-2.0-or-later

@@ -196,7 +196,7 @@ class OAI_Admin {
 	}
 	public static function page() {
 		if ( ! current_user_can( 'manage_options' ) ) {
-			wp_die( esc_html__( 'Недостаточно прав.' ) );
+			wp_die( esc_html__( 'Недостаточно прав.', 'okean-ai-admin' ) );
 		}
 		if ( isset( $_POST['oai_save_uninstall_policy'] ) && check_admin_referer( 'oai_uninstall_data_save' ) ) {
 			$posted  = isset( $_POST['oai_delete_data_on_uninstall'] ) && is_string( $_POST['oai_delete_data_on_uninstall'] ) ? wp_unslash( $_POST['oai_delete_data_on_uninstall'] ) : '0';

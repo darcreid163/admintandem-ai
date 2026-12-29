@@ -109,7 +109,7 @@ final class OAI_Pairing_Diagnostics {
 	}
 	public static function page() {
 		if ( ! current_user_can( 'manage_options' ) ) {
-			wp_die( esc_html__( 'Недостаточно прав.' ) );
+			wp_die( esc_html__( 'Недостаточно прав.', 'okean-ai-admin' ) );
 		}
 		$data = self::snapshot();
 		if ( is_wp_error( $data ) ) {
